@@ -9,8 +9,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # Environment variables
-.env
-.env.local
 .env.*.local
 
 # Build output
@@ -25,7 +23,6 @@ temp/
 coverage/
 
 # IDE-specific files
-.vscode/
 .idea/
 
 # Operating System files
@@ -49,3 +46,4 @@ out/
 # Backup files
 *~
 *.bak
+config.bat
